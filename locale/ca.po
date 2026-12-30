@@ -73,3 +73,11 @@ msgstr "Seqüència de factura segons diari"
 msgctxt "view:account.journal.invoice.sequence:"
 msgid "Account Invoice Sequence"
 msgstr "Seqüència de factura"
+
+msgctxt "model:account.journal.invoice.sequence,string:"
+msgid "Account Journal Invoice Sequence"
+msgstr "Seqüència de factura segons diari"
+
+msgctxt "model:ir.rule.group,name:rule_group_account_journal_invoice_sequence"
+msgid "Account Journal Invoice Sequence"
+msgstr "Seqüència de factura segons diari"
